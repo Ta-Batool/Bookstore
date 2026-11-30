@@ -1,4 +1,4 @@
-# 📚 Bookstore
+#  Bookstore
 
 A full-stack online bookstore where users can browse books, add them to a cart, save favorites, and make purchases. The website is containerized with Docker.
 
@@ -7,7 +7,7 @@ A full-stack online bookstore where users can browse books, add them to a cart, 
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
@@ -18,18 +18,18 @@ A full-stack online bookstore where users can browse books, add them to a cart, 
 
 ---
 
-## ✨ Features
+##  Features
 
-- 📖 **Browse books** in the store
-- 🛒 **Shopping cart**: add books and purchase them
-- ❤️ **Favorites**: save books you like
-- 🔌 **REST API** backend for managing books (controller, model and routes)
-- 🐳 **Dockerized** frontend and backend for consistent setup anywhere
-- 🚀 **Automated deployment** with a Jenkins CI/CD pipeline
+-  **Browse books** in the store
+-  **Shopping cart**: add books and purchase them
+-  **Favorites**: save books you like
+-  **REST API** backend for managing books (controller, model and routes)
+-  **Dockerized** frontend and backend for consistent setup anywhere
+-  **Automated deployment** with a Jenkins CI/CD pipeline
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 **Frontend**
 - React (built with Vite)
@@ -50,7 +50,7 @@ A full-stack online bookstore where users can browse books, add them to a cart, 
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 Bookstore/
@@ -87,7 +87,7 @@ Bookstore/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -117,7 +117,7 @@ The backend reads its configuration from a `.env` file inside the `backend/` fol
 
 ---
 
-## ⚙️ CI/CD Pipeline
+##  CI/CD Pipeline
 
 This project uses **Jenkins** to automatically build and deploy the app whenever code is pushed to the `main` branch. Manual triggers are also enabled for deployment.
 
@@ -134,7 +134,7 @@ Both the frontend and the backend have their own Dockerfile, and `docker-compose
 
 ---
 
-## 🖼 Screenshots
+##  Screenshots
 
 <img width="1366" height="640" alt="image" src="https://github.com/user-attachments/assets/cb664fb8-d69b-44ed-86db-7d7db6707bf2" />
 <img width="683" height="480" alt="image" src="https://github.com/user-attachments/assets/58cfb6cb-57cc-4a5f-ae94-928ed7692b57" />
@@ -142,10 +142,8 @@ Both the frontend and the backend have their own Dockerfile, and `docker-compose
 
 ---
 
-## 👤 Author
+##  Author
 
 - GitHub: [@Ta-Batool](https://github.com/Ta-Batool)
 
 ---
-
-⭐ If you found this project useful, consider giving it a star!
