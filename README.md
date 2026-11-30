@@ -14,7 +14,6 @@ A full-stack online bookstore where users can browse books, add them to a cart, 
 - [Project Structure](#-project-structure)
 - [Getting Started](#-getting-started)
 - [Screenshots](#-screenshots)
-- [Author](#-author)
 
 ---
 
@@ -139,11 +138,5 @@ Both the frontend and the backend have their own Dockerfile, and `docker-compose
 <img width="1366" height="640" alt="image" src="https://github.com/user-attachments/assets/cb664fb8-d69b-44ed-86db-7d7db6707bf2" />
 <img width="683" height="480" alt="image" src="https://github.com/user-attachments/assets/58cfb6cb-57cc-4a5f-ae94-928ed7692b57" />
 
-
----
-
-##  Author
-
-- GitHub: [@Ta-Batool](https://github.com/Ta-Batool)
 
 ---
